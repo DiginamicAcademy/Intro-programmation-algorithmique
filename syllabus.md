@@ -1,20 +1,20 @@
-# Syllabus — Introduction à la programmation et à l'algorithmique
+# Syllabus : Introduction à la programmation et à l'algorithmique
 
 ## 1. Fiche signalétique
 
 | Élément | Valeur |
 |---|---|
 | Intitulé | Introduction à la programmation et à l'algorithmique |
-| Titre RNCP visé | RNCP37674 — Titre professionnel Développeur web et web mobile |
-| Bloc visé | RNCP37674BC01 — Développer la partie front-end d'une application web ou web mobile sécurisée |
+| Titre RNCP visé | RNCP37674 : Titre professionnel Développeur web et web mobile |
+| Bloc visé | RNCP37674BC01 : Développer la partie front-end d'une application web ou web mobile sécurisée |
 | Durée | 2 jours, soit 14 h ; programme minuté : 13 h 55 |
 | Modalité | Autoformation guidée, sans formateur |
-| Version du cours | v1.2.0 |
-| Date du document | 3 décembre 2026 |
+| Version du cours | v1.2.1 |
+| Date du document | 4 décembre 2026 |
 
 ## 2. Public visé
 
-Apprenant·e·s préparant le titre professionnel Développeur web et web mobile (RNCP37674) et visant le bloc BC01 « Développer la partie front-end d'une application web ou web mobile sécurisée ».
+Apprenant·e·s préparant le titre professionnel Développeur web et web mobile (RNCP37674) et visant le bloc BC01 "Développer la partie front-end d'une application web ou web mobile sécurisée".
 
 Le module constitue une entrée en matière sur la pensée algorithmique et le JavaScript du navigateur. Aucune connaissance préalable en programmation n'est requise.
 
@@ -47,13 +47,13 @@ Le module travaille la compétence suivante du bloc BC01 :
 
 - **Développer la partie dynamique des interfaces utilisateur web ou web mobile.**
 
-Les chapitres 06 et 10 la mettent en œuvre : l'apprenant·e branche une fonction sur une page web — lire un champ, réagir à un clic, afficher un résultat — puis construit un jeu jouable dans une page, en séparant la logique du jeu de son affichage. Les autres objectifs du module, de l'algorithmique aux structures de données, fournissent le socle nécessaire à cette mise en œuvre.
+Les chapitres 06 et 10 la mettent en œuvre : l'apprenant·e branche une fonction sur une page web (lire un champ, réagir à un clic, afficher un résultat), puis construit un jeu jouable dans une page, en séparant la logique du jeu de son affichage. Les autres objectifs du module, de l'algorithmique aux structures de données, fournissent le socle nécessaire à cette mise en œuvre.
 
 ## 5. Programme minuté sur deux journées
 
 Les durées sont indicatives : chaque apprenant·e avance à son rythme.
 
-### Jour 1 — De l'idée au programme
+### Jour 1 : De l'idée au programme
 
 | # | Séquence | Durée | Contenu |
 |---|---|---|---|
@@ -66,7 +66,7 @@ Les durées sont indicatives : chaque apprenant·e avance à son rythme.
 
 **Total du jour 1 : 7 h 10.**
 
-### Jour 2 — Des algorithmes qui travaillent sur des données
+### Jour 2 : Des algorithmes qui travaillent sur des données
 
 | # | Séquence | Durée | Contenu |
 |---|---|---|---|
@@ -96,7 +96,7 @@ Les annexes se consultent librement ; elles ne sont pas minutées.
 - **Démarche par petits essais testés** : exécuter, tester, lire le message d'erreur, ouvrir les indices, puis consulter la correction en dernier recours et réécrire le code sans la regarder.
 - **Aide à distance** : le Discord de la formation et Nami, l'IA du Discord, sont sollicités pour des indices et des explications, non pour des solutions toutes faites. La règle des 10 minutes invite à demander après dix minutes de recherche infructueuse.
 - **Mini-projet mené par étapes testées**, de l'analyse à la page web.
-- **Auto-évaluation** à la fin de chaque chapitre, avec les listes « Je sais… ».
+- **Auto-évaluation** à la fin de chaque chapitre, avec les listes "Je sais…".
 
 ## 7. Moyens
 
@@ -110,7 +110,7 @@ Les annexes se consultent librement ; elles ne sont pas minutées.
 ## 8. Modalités d'évaluation
 
 - **Évaluation formative continue** : à chaque exercice, les tests automatiques du playground indiquent si le code est juste et, sinon, ce qui ne va pas. Les indices, puis les corrigés du support, accompagnent la progression.
-- **Auto-évaluation** : à la fin de chaque chapitre, les listes « Je sais… » sont cochées dans le playground.
+- **Auto-évaluation** : à la fin de chaque chapitre, les listes "Je sais…" sont cochées dans le playground.
 - **Dépôt final** : le soir du deuxième jour, l'apprenant·e télécharge le **journal** du playground et le dépose sur Moodle, dans le devoir prévu. Le journal contient, pour chaque exercice, les tentatives de code, le résultat des tests, les indices ouverts, les réponses et les schémas, le tout horodaté, ainsi que l'auto-évaluation. Il reprend les deux journées et porte une signature : toute modification après coup est détectée. C'est le seul dépôt de la formation.
 - **Mini-projet** : les versions 1 et 2 du jeu sont obligatoires et réalisées dans le playground ; la version 3 est un approfondissement. Le travail est consigné dans le journal.
 
@@ -130,4 +130,4 @@ Le support est constitué de pages Markdown consultables dans un navigateur réc
 
 ## 11. Mise à jour
 
-Document établi le 3 décembre 2026 d'après la version v1.2.0 du cours public [Intro-programmation-algorithmique](https://github.com/DiginamicAcademy/Intro-programmation-algorithmique).
+Document mis à jour le 4 décembre 2026, d'après la version v1.2.1 du cours public [Intro-programmation-algorithmique](https://github.com/DiginamicAcademy/Intro-programmation-algorithmique). Référentiel RNCP consulté le 4 décembre 2026 : [RNCP37674](https://www.francecompetences.fr/recherche/rncp/37674/).
